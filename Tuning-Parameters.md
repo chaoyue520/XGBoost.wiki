@@ -7,7 +7,7 @@
 
 * booster parameters
 
-取决于使用哪种booster。尽管有两种booster可供选择，但一般只使用`gbtree`，因为它的表现要优于linear booster。[参考](http://blog.csdn.net/u010657489/article/details/51952785)
+取决于使用哪种booster。适用于gbtree的参数和适用于gbliner的参数不尽相同。考虑到XGBoost算法在两者上的表现，目前多数使用gbtree参数。[参考](http://blog.csdn.net/u010657489/article/details/51952785)
 
 * task parameters
 
