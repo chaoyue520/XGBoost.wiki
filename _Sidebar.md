@@ -3,7 +3,7 @@
   * imbalance data
   * missing data
   * feature selection
-  * splitting data
+  * [splitting data](https://github.com/chaoyue520/XGBoost/wiki/Spliting-the-Data)
 
 * Training Model
   * setting parameters
