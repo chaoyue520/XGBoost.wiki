@@ -7,7 +7,7 @@
 
 * Training Model
   * setting parameters
-  * early stopping
+  * [early stopping](https://github.com/chaoyue520/XGBoost/wiki/Early-Stopping-Parameter)
   * important variables
 
 * [Prediction](https://github.com/chaoyue520/XGBoost/wiki/Prediction)
