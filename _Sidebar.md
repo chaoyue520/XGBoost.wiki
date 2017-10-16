@@ -6,7 +6,7 @@
   * [splitting data](https://github.com/chaoyue520/XGBoost/wiki/Spliting-Data)
 
 * Training Model
-  * setting parameters
+  * [setting parameters](https://github.com/chaoyue520/XGBoost/wiki/Tuning-Parameters)
   * [early stopping](https://github.com/chaoyue520/XGBoost/wiki/Early-Stopping-Parameter)
   * important variables
 
