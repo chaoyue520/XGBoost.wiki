@@ -10,7 +10,7 @@
   * early stopping
   * important variables
 
-* Prediction
+* [Prediction](https://github.com/chaoyue520/XGBoost/wiki/Prediction)
 
 * Remarks
   * adjusting parameter
