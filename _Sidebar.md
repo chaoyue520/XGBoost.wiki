@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/chaoyue520/XGBoost/wiki)
 * [Data Interface](https://github.com/chaoyue520/XGBoost/blob/master/data_set_cols_x.py)
   * [imbalance data](https://github.com/chaoyue520/XGBoost/wiki/imbalance-data)
   * [missing data](https://github.com/chaoyue520/XGBoost/wiki/Missing-Data)
