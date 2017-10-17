@@ -1,6 +1,6 @@
 * Home
 * Data Interface
-  * imbalance data
+  * [imbalance data](https://github.com/chaoyue520/XGBoost/wiki/imbalance-data)
   * [missing data](https://github.com/chaoyue520/XGBoost/wiki/Missing-Data)
   * [feature selection](https://github.com/chaoyue520/XGBoost/wiki/feature-selection)
   * [splitting data](https://github.com/chaoyue520/XGBoost/wiki/Spliting-Data)
