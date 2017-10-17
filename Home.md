@@ -1,1 +1,1 @@
-Welcome to the XGBoost wiki!
+This documents give a basic walkthrough of xgboost python package. And Explain how to [use XGBoost in Python](https://github.com/chaoyue520/XGBoost/blob/master/Using_XGB_in_Python.py).
