@@ -2,7 +2,7 @@
 * Data Interface
   * imbalance data
   * [missing data](https://github.com/chaoyue520/XGBoost/wiki/Missing-Data)
-  * feature selection
+  * [feature selection](https://github.com/chaoyue520/XGBoost/wiki/feature-selection)
   * [splitting data](https://github.com/chaoyue520/XGBoost/wiki/Spliting-Data)
 
 * Training Model
