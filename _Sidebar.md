@@ -3,7 +3,7 @@
   * imbalance data
   * [missing data](https://github.com/chaoyue520/XGBoost/wiki/Missing-Data)
   * feature selection
-  * [splitting data](https://github.com/chaoyue520/XGBoost/wiki/Spliting-Data)
+  * [splitting data](https://github.com/chaoyue520/XGBoost/blob/master/splitting_data.py)
 
 * Training Model
   * [setting parameters](https://github.com/chaoyue520/XGBoost/wiki/Tuning-Parameters)
