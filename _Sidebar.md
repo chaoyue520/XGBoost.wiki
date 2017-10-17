@@ -12,6 +12,6 @@
 
 * [Prediction](https://github.com/chaoyue520/XGBoost/blob/master/training_model.py)
 
-* Remarks
+* [Remarks](https://github.com/chaoyue520/XGBoost)
   * [adjusting parameter](https://github.com/chaoyue520/XGBoost/blob/master/adjust_paras.py)
   * [cutoff](https://github.com/chaoyue520/XGBoost/blob/master/cut_off.py)
