@@ -9,4 +9,4 @@
 
 ***
 
-常用解决方法为第一种，即负样本保留，正样本抽样到均衡状态时再进行建模，最后再模型应用前先对模型score进行修正，具体修正方法[参考](https://github.com/chaoyue520/XGBoost/blob/master/adjust_paras.py)。
+考虑到单机版模型机器内存的限制，通常采用解决方法为第一种，即负样本保留，正样本抽样到均衡状态时再进行建模，最后再模型应用前先对模型score进行修正，具体修正方法[参考](https://github.com/chaoyue520/XGBoost/blob/master/adjust_paras.py)。
